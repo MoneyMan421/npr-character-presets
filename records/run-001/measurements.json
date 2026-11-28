@@ -1,0 +1,42 @@
+{
+ "run": "001",
+ "date": "2026-11-27",
+ "blender": "4.2.9 LTS",
+ "mira": {
+  "base": "#E3BB62",
+  "verdict": "PASS",
+  "bands": {
+   "lit": {
+    "delta_e": 0.65,
+    "share_pct": 63.5
+   },
+   "shadow": {
+    "delta_e": 0.22,
+    "share_pct": 6.5
+   },
+   "mid": {
+    "delta_e": 3.32,
+    "share_pct": 24.8
+   }
+  },
+  "outline_match_pct": 42.7,
+  "other_share_pct": 5.2
+ },
+ "fern": {
+  "base": "#6F9243",
+  "verdict": "PASS",
+  "bands": {
+   "lit": {
+    "delta_e": 0.68,
+    "share_pct": 90.8
+   },
+   "shadow": {
+    "delta_e": 0.18,
+    "share_pct": 6.6
+   }
+  },
+  "outline_match_pct": 86.9,
+  "other_share_pct": 2.6
+ },
+ "practice_image": "proof/practice-mira-fern.png \u2014 both orbs at true scale (85 cm / 42.5 cm), one preset each, after pinning per-character group + outline copies"
+}

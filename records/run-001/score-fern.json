@@ -1,0 +1,51 @@
+{
+ "preset": "fern",
+ "base_hex": "#6F9243",
+ "sphere_pixels": 81251,
+ "other_share_pct": 2.6,
+ "bands": {
+  "lit": {
+   "measured_srgb": [
+    0.4353,
+    0.5765,
+    0.2627
+   ],
+   "expected_srgb": [
+    0.4353,
+    0.5725,
+    0.2627
+   ],
+   "delta_e": 0.68,
+   "tolerance": 6.0,
+   "share_pct": 90.8,
+   "pass": true
+  },
+  "shadow": {
+   "measured_srgb": [
+    0.2549,
+    0.4196,
+    0.2039
+   ],
+   "expected_srgb": [
+    0.254,
+    0.4179,
+    0.2025
+   ],
+   "delta_e": 0.18,
+   "tolerance": 8.0,
+   "share_pct": 6.6,
+   "pass": true
+  }
+ },
+ "outline": {
+  "expected_srgb": [
+   0.16,
+   0.12,
+   0.11
+  ],
+  "edge_pixels_sampled": 130,
+  "matching_pct": 86.9,
+  "pass": true
+ },
+ "verdict": "PASS"
+}

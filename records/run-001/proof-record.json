@@ -1,0 +1,92 @@
+{
+ "record_id": "NPR-001-CHARACTER-PRESETS-2026-11-27",
+ "record_type": "checker_result",
+ "standard": {
+  "name": "Proof Record",
+  "version": "0.3.0"
+ },
+ "subject": {
+  "kind": "skill",
+  "name": "npr-character-presets — Mira and Fern measured toon presets over the MIT toon reference",
+  "version": "npr-character-presets @ run 001",
+  "content_sha256": "a86d661b683ea68c1a4bc2992cc1b9b82957ac70b45a96c2ec7fdedc0b0d7ad0"
+ },
+ "method": {
+  "tool": "The vendored reference toon call (toon_setup.py, MIT) driven by this pack's presets, rendered in Cycles, scored by this pack's score_render.py",
+  "tool_version": "presets_data.py sha256:b1821223904acb52cec53e6d33aadb179bf5985f735b4e6e708630d029da95d9; toon_setup.py sha256:03272a542900ae68207b8dc809d028393f294ad9fc3250e929f718f273145c3a",
+  "procedure": "Per character: built a test sphere carrying a Principled material of her signature measured colour (Mira Antique Gold #E3BB62; Fern Leaf Tunic #6F9243), applied her preset, rendered 480x480 in Cycles, and classified every sphere pixel to the nearest predicted band colour (lit = base; mid = base x (0.45 + 0.55 tint); shadow = base x tint; linear-space multiply), reporting each band's median Delta E, its pixel share, and the silhouette outline match. Then rendered both characters together at true relative scale as the practice image.",
+  "measured_at": "2026-11-27",
+  "environment": "This VM, Blender 4.2.9 LTS, headless Cycles"
+ },
+ "measurements": [
+  {
+   "name": "Mira lit band Delta E",
+   "value": 0.65,
+   "target": "<= 6",
+   "result": "pass"
+  },
+  {
+   "name": "Mira mid band Delta E",
+   "value": 3.32,
+   "target": "<= 8",
+   "result": "pass"
+  },
+  {
+   "name": "Mira shadow band Delta E",
+   "value": 0.22,
+   "target": "<= 8",
+   "result": "pass"
+  },
+  {
+   "name": "Mira outline edge match %",
+   "value": 42.7,
+   "target": ">= 5",
+   "result": "pass"
+  },
+  {
+   "name": "Fern lit band Delta E",
+   "value": 0.68,
+   "target": "<= 6",
+   "result": "pass"
+  },
+  {
+   "name": "Fern shadow band Delta E",
+   "value": 0.18,
+   "target": "<= 8",
+   "result": "pass"
+  },
+  {
+   "name": "Fern outline edge match %",
+   "value": 86.9,
+   "target": ">= 5",
+   "result": "pass"
+  }
+ ],
+ "verdict": {
+  "result": "pass",
+  "summary": "Both presets reproduce their predicted band colours in rendered pixels on Blender 4.2.9 LTS; the two-character practice scene works with per-character group and outline copies pinned."
+ },
+ "evidence": [
+  "records/run-001/RUN-LOG.md",
+  "records/run-001/measurements.json",
+  "records/run-001/score-mira.json",
+  "records/run-001/score-fern.json",
+  "proof/render-mira.png",
+  "proof/render-fern.png",
+  "proof/practice-mira-fern.png"
+ ],
+ "limitations": [
+  "Proven on test spheres, not production character meshes (no character .blend exists yet).",
+  "The reference does not run as-is on Blender 4.2.9 (outline material node tree) and supports one toon configuration per scene as shipped; this pack's shim and per-character pinning work around both, measured in this run. Blender 5.x unverified.",
+  "First scoring attempt failed on two fixture/scorer faults of this pack's own making (base colour set in sRGB instead of linear; luminance clustering mis-assigned the small shadow crescent). Both fixed and re-run; the failed attempt is kept in the run log."
+ ],
+ "context": {
+  "related_record_ids": [
+   "VSK-001-VERIFIED-SHAPEKEYS-2026-11-27"
+  ]
+ },
+ "supersedes": null,
+ "issued_by": "Mira, record-keeper run on Biggs's go",
+ "issued_at": "2026-11-27T23:47:20Z",
+ "body_sha256": "435633da76c3799515bdba48b758ccc58c24ec7f8912eebb83887ae23bf15a0a"
+}

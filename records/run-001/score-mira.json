@@ -1,0 +1,67 @@
+{
+ "preset": "mira",
+ "base_hex": "#E3BB62",
+ "sphere_pixels": 82514,
+ "other_share_pct": 5.2,
+ "bands": {
+  "lit": {
+   "measured_srgb": [
+    0.8902,
+    0.7373,
+    0.3843
+   ],
+   "expected_srgb": [
+    0.8902,
+    0.7333,
+    0.3843
+   ],
+   "delta_e": 0.65,
+   "tolerance": 6.0,
+   "share_pct": 63.5,
+   "pass": true
+  },
+  "shadow": {
+   "measured_srgb": [
+    0.149,
+    0.2941,
+    0.302
+   ],
+   "expected_srgb": [
+    0.1466,
+    0.2925,
+    0.301
+   ],
+   "delta_e": 0.22,
+   "tolerance": 8.0,
+   "share_pct": 6.5,
+   "pass": true
+  },
+  "mid": {
+   "measured_srgb": [
+    0.6627,
+    0.5725,
+    0.349
+   ],
+   "expected_srgb": [
+    0.6311,
+    0.5487,
+    0.3416
+   ],
+   "delta_e": 3.32,
+   "tolerance": 8.0,
+   "share_pct": 24.8,
+   "pass": true
+  }
+ },
+ "outline": {
+  "expected_srgb": [
+   0.05,
+   0.13,
+   0.24
+  ],
+  "edge_pixels_sampled": 131,
+  "matching_pct": 42.7,
+  "pass": true
+ },
+ "verdict": "PASS"
+}
